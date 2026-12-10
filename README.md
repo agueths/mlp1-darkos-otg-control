@@ -26,3 +26,7 @@ Before using this script, read these hardware guidelines carefully:
 3. Ensure the script has execution permissions (optional if copied to a FAT32/exFAT ROM partition, required if placed on an ext4 partition):
    ```bash
    chmod +x "/roms2/tools/OTG Control.sh"
+
+## Credits & AI Assistance
+
+This script was created with the assistance of **Gemini** (Google's AI), which helped structure the step-by-step feedback, sysfs `otg_mode` auto-detection, and safety prompts, while the hardware behavior, electrical precautions, and real-world testing on the **Miniloong Pocket 1** running **dArkOS** were guided and validated by the author.
